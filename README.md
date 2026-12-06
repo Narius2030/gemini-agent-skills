@@ -14,6 +14,7 @@ The skills focus on correctness, data integrity, and safety for software and dat
 | `feature-develop` | [`feature-develop/`](feature-develop/SKILL.md) | Exact `[feature-develop]` tag | Gated feature workflow: gather context → write a task plan → **wait for approval** → implement → review against the plan → fix loop → **wait for user acceptance**. |
 | `bug-investigation` | [`bug-investigation/`](bug-investigation/SKILL.md) | By request type | Evidence-driven root-cause analysis for bugs, test failures, regressions, and data-pipeline anomalies. |
 | `code-review` | [`code-review/`](code-review/SKILL.md) | By request type | Reviews diffs and PRs/MRs for correctness, data integrity, security, operability, and regression risk. |
+| `clean-code-engineering` | [`clean-code/`](clean-code/SKILL.md) | By request type / via `ad-hoc` & `feature-develop` | Pragmatic clean-code and software-design principles: simplest maintainable solution, avoiding unnecessary abstractions, patterns, or dependencies. |
 | `research-decision` | [`research-decision/`](research-decision/SKILL.md) | By request type | Technical research, library/version evaluation, architecture trade-offs, and ADRs. |
 | `reverse-engineering` | [`reverse-engineering/`](reverse-engineering/SKILL.md) | By request type | Rebuilds a working picture of an unfamiliar codebase or pipeline: entry points, call graphs, config, data flow. |
 
@@ -23,6 +24,7 @@ The skills focus on correctness, data integrity, and safety for software and dat
 .
 ├── ad-hoc/SKILL.md
 ├── bug-investigation/SKILL.md
+├── clean-code/SKILL.md
 ├── code-review/SKILL.md
 ├── feature-develop/SKILL.md
 ├── research-decision/SKILL.md
@@ -76,6 +78,7 @@ The other skills are picked by what you ask for, so you don't need a tag:
 
 - "Why does this test fail intermittently?" → `bug-investigation`
 - "Review this diff / MR" → `code-review`
+- "Refactor this helper cleanly without over-engineering it" → `clean-code-engineering` (also applied by `ad-hoc` and `feature-develop`)
 - "Should we use Iceberg or Delta for this table?" → `research-decision`
 - "How does data flow through this legacy pipeline?" → `reverse-engineering`
 
@@ -90,6 +93,7 @@ The skills work best with a global instruction file (for example `AGENTS.md` or 
 | `feature-develop` | New features and substantial enhancements |
 | `bug-investigation` | Debugging, incident analysis, root-cause investigation |
 | `code-review` | Reviewing code changes, PRs, and implementation quality |
+| `clean-code-engineering` | Applying pragmatic clean-code and design principles during implementation or refactoring |
 | `research-decision` | Technical research, technology evaluation, architecture decisions |
 | `reverse-engineering` | Understanding undocumented systems, legacy code, and existing behavior |
 
