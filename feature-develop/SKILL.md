@@ -68,7 +68,7 @@ The plan must contain:
 - **Context:** relevant repository findings and existing behavior.
 - **Scope:** included work and explicit non-goals.
 - **Assumptions and open questions:** mark unresolved items clearly.
-- **Proposed design:** approach, affected components/files, interfaces, data flow, and important trade-offs.
+- **Proposed design:** approach, affected components/files, interfaces, data flow, and important trade-offs, following `clean-code-engineering` (`../clean-code/SKILL.md`) to choose the simplest maintainable solution without unnecessary abstractions, layers, or dependencies.
 - **Implementation steps:** ordered, actionable steps.
 - **Test plan:** unit, integration, regression, static-analysis, and/or manual checks as applicable.
 - **Acceptance criteria:** observable, verifiable conditions for completion.
@@ -100,7 +100,7 @@ After approval:
 
 1. Record the approval and date/time in the plan's execution log; set status to `APPROVED`, then `IMPLEMENTING`.
 2. Implement only the approved scope.
-3. Follow existing project conventions and reuse established abstractions.
+3. Follow existing project conventions, reuse established abstractions, and apply the clean-code and software-design principles in `clean-code-engineering` (`../clean-code/SKILL.md`) (prefer direct solutions, avoid unnecessary abstractions, patterns, or dependencies, and preserve existing behavior and contracts).
 4. Keep changes focused. Avoid unrelated refactoring, dependency upgrades, formatting churn, or opportunistic cleanup unless the approved plan includes them.
 5. Add or update tests alongside the implementation.
 6. Do not modify secrets, production data, deployment environments, or perform destructive operations unless specifically authorized.
@@ -124,7 +124,7 @@ Review in this order:
 4. **Tests:** inspect test quality and coverage; run relevant tests and checks where possible.
 5. **Security and data safety:** inspect authorization, validation, injection risks, secrets, sensitive data, and destructive behavior as applicable.
 6. **Reliability and operations:** inspect error handling, retries, observability, migrations, rollback implications, and performance as applicable.
-7. **Maintainability:** inspect readability, consistency with repository patterns, and unnecessary complexity.
+7. **Maintainability:** inspect readability, consistency with repository patterns, and unnecessary complexity, checking alignment with `clean-code-engineering` (`../clean-code/SKILL.md`).
 
 Classify findings as:
 - `BLOCKER` — must be fixed before user review.

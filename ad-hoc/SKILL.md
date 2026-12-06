@@ -77,6 +77,7 @@ Do not perform broad repository exploration when a targeted inspection is enough
 - Make the smallest change that satisfies the request.
 - Keep the change within the stated scope.
 - Follow established naming, formatting, architecture, and testing conventions.
+- Apply the clean-code and software-design principles in `clean-code-engineering` (`../clean-code/SKILL.md`) for any code or refactoring changes: prefer direct solutions, avoid unnecessary abstractions, patterns, or dependencies, and preserve existing behavior and contracts.
 - Avoid unrelated refactoring, dependency upgrades, formatting churn, or speculative improvements.
 - Add or update focused tests when appropriate.
 - Do not modify secrets, production data, deployment environments, or perform destructive operations without explicit authorization.
@@ -122,6 +123,7 @@ If the request cannot be completed safely or lacks essential information, explai
 
 - `[ad-hoc]` is for simple, discrete, on-demand work.
 - `[feature-develop]` is for substantial feature work that benefits from context discovery, a written task plan, explicit implementation approval, independent review, and final user acceptance.
+- `clean-code-engineering` (`../clean-code/SKILL.md`) provides the pragmatic clean-code and software-design principles to apply when writing, modifying, or refactoring code under `[ad-hoc]`.
 - If a request tagged `[ad-hoc]` turns out to require substantial design, multiple coordinated implementation stages, broad cross-module changes, or significant architectural decisions, pause and recommend switching to `[feature-develop]`. Do not silently bypass that workflow's approval gates.
 
 ## Non-negotiable rules
